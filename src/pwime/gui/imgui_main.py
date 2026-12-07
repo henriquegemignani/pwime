@@ -59,7 +59,7 @@ def main_gui() -> None:
                 if asset_manager.get_asset_type(i) not in state().selected_asset_types:
                     continue
 
-                if state().asset_filter.lower() not in state().get_asset_name(i):
+                if state().asset_filter.lower() not in state().get_asset_name(i).lower():
                     continue
 
                 imgui.table_next_row()
